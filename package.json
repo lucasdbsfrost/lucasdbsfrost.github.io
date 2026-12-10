@@ -10,7 +10,7 @@
     "audit": "npm audit --audit-level=moderate"
   },
   "dependencies": {
-    "@fontsource-variable/red-hat-display": "5.3.0",
+    "@fontsource-variable/red-hat-display": "5.3.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "three": "0.186.1"
